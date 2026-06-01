@@ -1,0 +1,107 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+body {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1gL-YO5p_w7r0Zw4lQ8hypFKmyPOvjZoRfQ&s);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0; /* Прибираємо дефолтні відступи сайту */
+    font-family: Arial, sans-serif; /* Робимо шрифт сучаснішим */
+    display: grid;
+    grid-template-rows: auto 1fr auto; /* Шапка, контент (займає весь простір), футер */
+}
+
+h1 {
+    color: lightskyblue;
+}
+
+h2 {
+    color: lightskyblue;
+}
+
+.left, .right {
+    width: 50%;        
+    float: left;   
+    box-sizing: border-box; 
+}
+
+/* --- ОНОВЛЕНА НАВІГАЦІЯ --- */
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 10px 20px; /* Внутрішні відступи для панелі */
+    overflow: hidden;
+    background-color: rgba(51, 51, 51, 0.95); /* Трохи прозорий темний фон */
+    display: flex;
+    align-items: center; /* Центрування по вертикалі */
+    justify-content: space-between; /* Розсуває логотип і центр в різні боки */
+    backdrop-filter: blur(5px); /* Ефект розмиття фону за панеллю */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Гарна тінь під меню */
+}
+
+/* Стилі для контейнера з центральними посиланнями */
+.center-menu {
+    display: flex;
+    gap: 15px; /* Відступи між центральними кнопками */
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%); /* Ідеальне центрування по центру екрана */
+}
+
+/* Стилі для посилань */
+ul li a {
+    display: block;
+    color: #e0e0e0;
+    text-align: center;
+    padding: 10px 20px;
+    text-decoration: none; /* Прибираємо підкреслення */
+    font-weight: 500;
+    text-transform: uppercase; /* Робимо літери великими для стилю */
+    font-size: 14px;
+    letter-spacing: 1px; /* Відступи між літерами */
+    transition: all 0.3s ease; /* Плавна анімація при наведенні */
+    border-radius: 5px; /* Закруглені кути для ефекту ховеру */
+}
+
+/* Ефект при наведенні на звичайні посилання */
+ul li a:hover {
+    color: lightskyblue;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Окремі стилі для логотипу ROBLOX */
+li.Roblox a {
+    font-size: 22px;
+    font-weight: 900;
+    color: #fff;
+    letter-spacing: 2px;
+    padding: 5px 10px;
+}
+
+li.Roblox a:hover {
+    color: lightskyblue;
+    background: none; /* Прибираємо фон для логотипу при наведенні */
+}
+
+img{
+    height: 300px;
+}
+
+.img2{
+
+    height: 300px;
+}
+.img3{
+    height: 300px;
+}
+h1{
+    color: lightskyblue;
+}
+footer{
+    background-color: rgba(51, 51, 51, 0.95);
+    color: white;
+}
